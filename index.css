@@ -1,0 +1,29 @@
+body{
+  background-color: #282c34;
+  color: white;
+  text-align: center;
+  font-size: 4em;
+  font-family: 'Arial', sans-serif;
+}
+
+.counter{
+  font-size:6em;
+  margin :50px;
+  padding:20px;
+  border:5px solid white;
+  border-radius:20px;
+  background-color:#61dafb;
+  
+}
+
+.function{
+  font-size:5em;
+  margin :20px;
+  padding:10px;
+  border:3px solid white;
+  border-radius:10px;
+  background-color: #61dafb;
+  border : none;
+  cursor: pointer;
+  white-space: 80px;
+}
